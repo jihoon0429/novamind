@@ -1,0 +1,117 @@
+/* ==========================================================================
+   NovaMind - NotebookLM 스타일 가독성 및 디자인 CSS (style.css)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 메인 화면 (Main Area) 배경 및 기본 글자 색상
+   -------------------------------------------------------------------------- */
+.stApp {
+    background-color: #f8fafc !important; /* 전체 메인 배경색 (밝은 라이트 그레이) */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 메인 화면 영역의 제목 및 일반 글자 색상 */
+[data-testid="stMain"] h1,
+[data-testid="stMain"] h2,
+[data-testid="stMain"] h3,
+[data-testid="stMain"] h4,
+[data-testid="stMain"] h5,
+[data-testid="stMain"] p,
+[data-testid="stMain"] span,
+[data-testid="stMain"] label {
+    color: #0f172a !important; /* 메인 화면 글자색: 진한 남색/검정 (수정 가능) */
+}
+
+
+/* --------------------------------------------------------------------------
+   2. 사이드바 (Sidebar) - 어두운 배경에 밝은 글자색으로 수정!
+   -------------------------------------------------------------------------- */
+/* 사이드바 전체 배경색 */
+[data-testid="stSidebar"] {
+    background-color: #1e293b !important; /* 사이드바 배경색: 어두운 슬레이트 네이비 */
+    border-right: 1px solid #334155 !important;
+}
+
+/* 사이드바 내부 모든 제목, 라벨, 설명 글자 색상 (밝은 색 고정) */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] h4,
+[data-testid="stSidebar"] h5,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label {
+    color: #f8fafc !important; /* 사이드바 제목/라벨 글자색: 선명한 흰색 (수정 가능) */
+}
+
+/* 사이드바 보조 설명글 (가이드 문구) 색상 */
+[data-testid="stSidebar"] .stCaption,
+[data-testid="stSidebar"] small {
+    color: #94a3b8 !important; /* 사이드바 캡션 글자색: 연한 회색 (수정 가능) */
+}
+
+/* 사이드바 입력창 & 드롭다운 박스 배경 및 글자색 */
+[data-testid="stSidebar"] input,
+[data-testid="stSidebar"] select,
+[data-testid="stSidebar"] div[role="combobox"] {
+    background-color: #0f172a !important; /* 입력창 배경색 */
+    color: #ffffff !important; /* 입력창 내부 글자색: 흰색 */
+    border: 1px solid #475569 !important;
+    border-radius: 8px !important;
+}
+
+
+/* --------------------------------------------------------------------------
+   3. NotebookLM 카드 & 스텝 뱃지 스타일
+   -------------------------------------------------------------------------- */
+/* 메인 화면 하얀색 카드 박스 */
+.nb-card {
+    background-color: #ffffff !important; /* 카드 배경색: 순백색 */
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* 1단계, 2단계, 3단계 스텝 태그 뱃지 */
+.step-badge {
+    display: inline-block;
+    background-color: #eff6ff !important; /* 뱃지 배경색: 연한 파랑 */
+    color: #2563eb !important;            /* 뱃지 글자색: 파란색 (수정 가능) */
+    font-weight: 700;
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid #bfdbfe !important;
+    margin-bottom: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   4. 버튼 스타일
+   -------------------------------------------------------------------------- */
+.stButton > button {
+    background-color: #2563eb !important; /* 버튼 배경색: 파란색 (수정 가능) */
+    color: #ffffff !important;            /* 버튼 글자색: 흰색 (수정 가능) */
+    font-weight: 600 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 8px 16px !important;
+    box-shadow: none !important;
+    transition: background-color 0.2s;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8 !important; /* 버튼 마우스 올렸을 때 색상 */
+}
+
+/* 사이드바 파일 목록 태그 */
+.source-item {
+    background-color: #0f172a !important;
+    border: 1px solid #334155 !important;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #cbd5e1 !important; /* 파일명 글자색: 연한 회색 */
+}
